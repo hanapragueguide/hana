@@ -1093,3 +1093,39 @@ footer {
 .skip-link:focus {
     top: 0;
 }
+
+/* Featured guest testimonial */
+.testimonial-feature {
+    display: grid;
+    gap: 24px;
+    align-items: center;
+    margin-top: 32px;
+}
+
+.testimonial-feature::before {
+    content: none;
+}
+
+.testimonial-feature-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+}
+
+.testimonial-feature-copy h3 {
+    margin-bottom: 14px;
+    color: var(--color-heading);
+}
+
+.testimonial-feature-copy .testimonial-text {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+@media (min-width: 750px) {
+    .testimonial-feature {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+        gap: 32px;
+    }
+}
